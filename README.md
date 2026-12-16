@@ -41,7 +41,7 @@ Jogo no estilo **Space Invaders** escrito em **C** com a biblioteca **Allegro 5*
 └── README.md
 ```
 
-## 🛠️
+## 
 
 - **C**
 - **Allegro 5**: janela, timer, teclado, eventos, primitivas gráficas e fontes TrueType (módulos `allegro`, `allegro_font`, `allegro_ttf`, `allegro_primitives` e `allegro_image`)
@@ -91,6 +91,6 @@ Jogo no estilo **Space Invaders** escrito em **C** com a biblioteca **Allegro 5*
 - Menu inicial e opção de reiniciar sem fechar o jogo.
 - Separar o código em vários arquivos (`.c` e `.h`).
 
-## 📜 Créditos
+##  Créditos
 
 Projeto desenvolvido na disciplina de PDS 1 (DCC-UFMG), Com auxilio do codigo base do Professor Pedro Olmo disponibilizado em suas aulas.
