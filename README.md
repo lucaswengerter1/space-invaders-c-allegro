@@ -2,7 +2,7 @@
 
 Jogo no estilo **Space Invaders** escrito em **C** com a biblioteca **Allegro 5**. Projeto final da disciplina de **PDS** (DCC-UFMG).
 
-![gif do jogo](Docs/invadersfinalgif.gif)
+![gif do jogo](Docs/invadersgif.gif)
 
 ##  Como jogar
 
